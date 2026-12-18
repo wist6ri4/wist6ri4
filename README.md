@@ -34,6 +34,11 @@ Exploring new frameworks and tools, with a focus on cleaner, more maintainable c
 
 ## GitHub activity
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=wist6ri4&amp;theme=github-compact&amp;hide_border=true">
+  <img width="100%" alt="GitHub contribution activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=wist6ri4&amp;theme=github-light&amp;hide_border=true">
+</picture>
+
 <p>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=wist6ri4&amp;show_icons=true&amp;theme=github_dark&amp;hide_border=true&amp;bg_color=00000000&amp;title_color=79B8FF&amp;icon_color=79B8FF">
@@ -46,14 +51,9 @@ Exploring new frameworks and tools, with a focus on cleaner, more maintainable c
 </p>
 
 <details>
-<summary>More contribution stats</summary>
+<summary>Contribution streak</summary>
 
 <br>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=wist6ri4&amp;theme=github-compact&amp;hide_border=true">
-  <img width="100%" alt="GitHub contribution activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=wist6ri4&amp;theme=github-light&amp;hide_border=true">
-</picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=wist6ri4&amp;theme=dark&amp;hide_border=true">
