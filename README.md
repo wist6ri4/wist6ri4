@@ -34,10 +34,7 @@ Exploring new frameworks and tools, with a focus on cleaner, more maintainable c
 
 ## GitHub activity
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=wist6ri4&amp;theme=github-compact&amp;hide_border=true">
-  <img width="100%" alt="GitHub contribution activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=wist6ri4&amp;theme=github-light&amp;hide_border=true">
-</picture>
+<img width="100%" alt="GitHub contribution calendar" src="https://ghchart.rshah.org/2864AD/wist6ri4">
 
 <p>
   <picture>
